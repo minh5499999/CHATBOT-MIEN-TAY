@@ -1,0 +1,37 @@
+{
+  "staging_build_id": "release_candidate_20261123_excel_calo",
+  "ledger_total_rows": 993,
+  "exported_total": 725,
+  "train_count": 655,
+  "val_count": 70,
+  "overlay_count": 0,
+  "style_safety_count": 8,
+  "skipped_reasons": {
+    "non_train_split:Test": 198,
+    "scope:NEEDS_REVIEW": 1,
+    "demo_excluded": 1,
+    "disallowed:HOLD_REVIEW": 40,
+    "disallowed:HOLD_V3_MEDICAL_LIMITED": 36
+  },
+  "group_distribution": {
+    "01_chao_hoi": 2,
+    "02_huong_dan_nau_an": 1,
+    "06_thay_the_nguyen_lieu": 1,
+    "08_dinh_duong": 1,
+    "11_suc_khoe_an_toan": 3,
+    "An toàn thực phẩm": 51,
+    "Bảo quản và chế biến thực phẩm": 64,
+    "Chào hỏi, cảm ơn, tạm biệt": 32,
+    "Dinh dưỡng trong ăn uống": 57,
+    "Gợi ý món ăn theo nhu cầu dinh dưỡng": 54,
+    "Gợi ý ăn uống khi cảm, ho, sốt, mệt mỏi hoặc trong thời kỳ kinh nguyệt": 5,
+    "Hướng dẫn nấu món ăn miền Tây": 120,
+    "Hướng dẫn nấu ăn": 78,
+    "Món ăn miền Tây": 64,
+    "Nguyên liệu và gia vị": 64,
+    "Phân tích và điều chỉnh công thức": 64,
+    "Thay thế nguyên liệu": 64
+  },
+  "seed": 42,
+  "val_ratio": 0.1
+}

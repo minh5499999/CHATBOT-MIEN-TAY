@@ -1,0 +1,180 @@
+{"text": "Xin chào, hôm nay trời mưa lạnh quá gợi ý giúp mình vài món thịt kho ăn cơm nha", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Bữa nay nhà còn ít thịt ba chỉ với trứng, mần món gì bắt cơm đây bếp ơi?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Trời oi bức quá muốn đổi món thanh mát dễ nuốt, tư vấn cho mình vài món canh", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Cuối tuần cả nhà sum họp nên nấu món miền Tây nào ngon mà dễ làm?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Tối nay đi làm về trễ không biết ăn cái gì, gợi ý giùm tui mấy món mặn ăn với cơm trắng", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Trong tủ lạnh còn cá lóc với rau đắng, nấu được món nào ngon vậy bạn?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Mình muốn tìm mấy món chay thanh đạm cho ngày rằm, bạn đề xuất giúp nhé", "intent": "goi_y_mon", "group": "07_mon_an_dinh_duong"}
+{"text": "Sinh viên ít tiền cuối tháng còn trứng với đậu hũ thì chế biến món gì đưa cơm?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Bữa trưa ngán đồ dầu mỡ quá, có món nào luộc hoặc hấp ngon miệng không?", "intent": "goi_y_mon", "group": "07_mon_an_dinh_duong"}
+{"text": "Thèm ăn đồ miền Tây chua chua ngọt ngọt lắm, có những món nào tiêu biểu vậy?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Nhà có người lớn tuổi thích ăn đồ mềm dễ tiêu, gợi ý cho mình vài món phù hợp", "intent": "goi_y_mon", "group": "07_mon_an_dinh_duong"}
+{"text": "Chào ngoại, chỉ mình công thức nấu canh chua cá lóc chuẩn vị miền Tây với", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Hướng dẫn dùm mình cách làm thịt kho tàu nước dừa hột vịt sao cho mềm ngon", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Bếp ơi cho mình xin công thức cá kèo kho rau răm đầy đủ nguyên liệu và bước làm nha", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Mình muốn tự nấu lẩu mắm miền Tây đãi bạn, hướng dẫn chi tiết từng bước giúp mình", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cách làm bánh xèo miền Tây vỏ giòn rụm như thế nào vậy bạn?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Chỉ cho tui cách nấu bún nước lèo Sóc Trăng đậm đà đúng điệu miền Tây", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Hôm nay mình tính làm gà kho gừng, gửi giúp mình hướng dẫn nấu món này nha", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Bạn ơi công thức nấu cháo cá lóc rau đắng cần chuẩn bị gì và làm sao?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Nấu tép rang dừa béo ngậy ăn cơm trắng theo công thức nào chuẩn nhất?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cho mình xem hướng dẫn làm sườn ram mặn ngọt cho bữa cơm chiều", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cách kho cá bông lau nước dừa thơm béo miền Tây làm sao vậy bếp?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cá lóc mua về nhiều nhớt quá, sơ chế và khử mùi tanh bằng cách nào sạch nhất?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Trước khi kho thì ướp thịt ba chỉ với gia vị gì cho thấm đều và lên màu đẹp?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Làm sạch lòng heo không bị hôi trước khi luộc thì phải chà với gì vậy bạn?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Mực tươi mua về làm sao bóc màng và khử mùi tanh trước khi xào?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Chặt gà và rửa gà với gừng rượu thế nào để luộc không bị thâm da?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Thái thịt bò ngang thớ ra sao và ướp với dầu ăn thế nào cho mềm?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Lươn đồng nhiều nhớt lắm, sơ chế bằng muối hay tro bếp để không tanh?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Ốc bươu mua ngoài chợ về ngâm nước gạo với ớt bao lâu thì sạch bùn?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Khử mùi hôi thịt vịt trước khi nấu cháo gỏi cần bóp với những gì?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Sơ chế măng tươi sao cho hết vị đắng và an toàn trước khi kho cá?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Mướp đắng cắt lát ngâm nước đá thế nào để xào trứng bớt đắng mà vẫn giòn?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Kho cá tộ nên để lửa lớn hay lửa riu riu để nước kho sánh lại không bị cháy?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Chiên chả giò sao cho vỏ giòn lâu mà không bị ngấm nhiều dầu mỡ?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Thắng nước màu đường kho thịt tới độ nào thì cho nước dừa vô để không bị đắng?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Xào rau muống tỏi bước nào thả rau để rau xanh mướt không bị thâm đen?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Nấu canh chua khi nào mới cho giá đỗ và rau thơm vào để không bị nhũn?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Làm sao để luộc trứng lòng đào bóc vỏ dễ dàng không bị vỡ lòng trắng?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Hấp cá bằng bia hay gừng sả mất bước nào để cá chín ngọt thịt không nát?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Khi nấu thịt kho tàu, đậy nắp hay mở nắp nồi để nước kho trong veo?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Rim tôm thịt bước đảo lửa thế nào để vỏ tôm bóng đỏ và thấm gia vị?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Trộn bột bánh xèo tỉ lệ nước cốt dừa ra sao để tráng mỏng giòn rìa?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Kho mắm cá linh bước lọc xương sau khi nấu sôi thực hiện thế nào?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Nhà mình hết me vắt rồi, nấu canh chua thì dùng gì thay thế được vậy bạn?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có nước dừa tươi để kho thịt thì thay bằng nước lọc hay gì cho ngọt thanh?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Mình không ăn được mắm ruốc, nếu nấu bún bò hay thịt kho sả có thể thay bằng gia vị nào?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Hết đường phèn rồi, nêm canh hoặc nấu chè dùng đường cát vàng thay thế ổn không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có cá lóc thì thay bằng loại cá nào nấu canh chua miền Tây vẫn ngon?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Ai ăn chay không dùng nước mắm được thì đổi sang loại nước chấm nào khi kho tiêu?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Thiếu lá giang khi nấu canh gà thì dùng trái gì hay lá nào chua dịu thay thế?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Nhà hết bột năng để tạo độ sánh cho súp cua, dùng bột bắp hay bột gạo thay được không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có hành tím phi sẵn, thay bằng tỏi phi hoặc đầu hành lá có hợp món kho không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Dị ứng tôm khô khi nấu nước lèo thì thay bằng nguyên liệu nào để vẫn ngọt nước?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có dầu điều để tạo màu đẹp cho món bò kho thì dùng gì thay cho tự nhiên?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Thịt kho hột vịt nấu xong dư nhiều lắm, bảo quản tủ lạnh được mấy ngày vậy bếp?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Rau thơm và ngò gai mua về cất ngăn mát thế nào để cả tuần vẫn xanh tươi không héo?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Cá đồng làm sạch rồi cấp đông được bao lâu mà khi rã đông thịt không bị bở?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Bánh tét lá cẩm chưa cắt để bên ngoài nhiệt độ phòng giữ được mấy hôm?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Nước cốt dừa vắt xong chưa dùng hết nên bảo quản thế nào để không bị tách dầu chua?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Canh chua cá lóc nấu xong để qua đêm có nên hâm lại hay dễ bị ôi thiu?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Tỏi ớt băm ngâm dầu hoặc để hũ kín bảo quản ra sao để không bị mốc?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Lạp xưởng tươi miền Tây mua về nên phơi nắng hay trữ ngăn đá dùng dần?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Thịt heo mua buổi sáng chưa nấu liền thì để ngăn mát hay ngăn đông tốt hơn?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Mắm cá linh sau khi mở nắp hũ để bên ngoài hay cho vào tủ lạnh để giữ vị?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Cách bảo quản chả giò đã cuốn sẵn trong hộp kín để cuối tuần lấy ra chiên?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Một tô canh chua cá lóc hoặc 1 phần thịt kho tàu khoảng bao nhiêu calo vậy bạn?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Mình đang tập gym cần nhiều chất đạm, món miền Tây nào giàu protein mà ít béo?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Người đang giảm cân ăn cơm với thịt ba chỉ kho trứng có nhiều calo quá không?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Cá lóc và thịt gà luộc thì món nào nhiều chất đạm và ít chất béo hơn?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Canh rau ngót nấu thịt băm cung cấp những dưỡng chất và chất xơ nào đáng chú ý?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Món gỏi ngó sen tôm thịt có ít dầu mỡ và phù hợp cho người muốn kiểm soát năng lượng không?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Một chén cơm trắng kèm cá kho tộ ước chừng khoảng bao nhiêu kcal và natri?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Ăn đậu hũ sốt cà chua thay thịt giúp giảm chất béo bão hòa thế nào?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Khẩu phần 4 người nấu thịt kho nước dừa thì tổng năng lượng khoảng bao nhiêu calo?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Bữa tối muốn ăn ít calo và nhiều chất xơ từ rau củ luộc chấm kho quẹt thì sao?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Hàm lượng đạm trong 100g ức gà áp chảo so với cá thu kho ra sao?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Mình bận quá chỉ có 15 phút nghỉ trưa, gợi ý món nào nấu nhanh gọn lẹ giúp với", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Đi làm về muộn muốn làm món gì nhanh dưới 20 phút cho kịp bữa tối", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Sáng nay vội đi học, có món nào làm lẹ trong 10 phút mà vẫn đủ chất không?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Chỉ có trứng với cà chua, nấu món gì nhanh gọn nhất bây giờ bạn ơi?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Món canh nào nấu nhanh dưới 15 phút mà không cần hầm xương lâu?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Gợi ý thực đơn cơm nhà 2 món nấu siêu tốc trong 20 phút buổi tối", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Có món thịt băm nào xào nhanh gọn ăn liền với cơm nóng không?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Làm món gì lẹ lẹ để mang cơm hộp đi làm sáng mai vậy bếp?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Món xào nào chế biến nhanh trong vòng 10 phút cho người bận rộn?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Nấu cháo gì nhanh không tốn thời gian ninh lâu cho bữa tối nhẹ nhàng?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Món nào dễ làm và nấu nhanh nhất với tôm tươi trong tủ lạnh?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Bông điên điển là rau gì và thường nấu với món miền Tây nào vậy bạn?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Nước mắm nhĩ khác gì với nước mắm pha tỏi ớt thông thường?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Tại sao nấu canh chua người miền Tây hay cho thêm ngò ôm và rau om vậy?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Mắm cá linh với mắm cá sặc khác nhau ở điểm nào khi nấu lẩu mắm?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Vì sao khi kho cá nên dùng nồi đất hoặc kho tộ thì cá lại thơm ngon hơn?", "intent": "thong_tin", "group": "02_huong_dan_nau_an"}
+{"text": "Lá giang có vị chua thế nào và hay kết hợp với thịt gà hay cá?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Trái bần chín dùng trong ẩm thực miền Tây có tác dụng tạo vị gì?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Đường thốt nốt An Giang khác đường mía ở hương thơm và màu sắc ra sao?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Có nên rửa thịt sống dưới vòi nước mạnh không hay dễ làm bắn vi khuẩn?", "intent": "thong_tin", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Ngâm gạo nếp với nước cốt lá cẩm có bị mất màu khi nấu lâu không?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Kho quẹt truyền thống miền Tây dùng mỡ heo hay tóp mỡ là đúng vị nhất?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Mấy ngày mưa dầm buồn miệng muốn ăn gì nóng hổi thơm lừng, gợi ý vài món giúp với", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Nhà có tôm tươi với bí đỏ, nên nấu món gì ngon cho bé ăn cơm đây bạn?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Đổi món ngày thường bằng vài món xào hoặc kho theo vị miền Tây đi bếp ơi", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Sáng nay muốn ăn món nước nóng ấm bụng, gợi ý giúp mình vài lựa chọn", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Bữa cơm gia đình cuối tuần có thịt heo và cá lóc thì xếp mâm món nào hợp?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Mình thích vị béo bùi của nước cốt dừa, có những món mặn hay chè nào đặc trưng?", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Chiều nay thèm món kho quẹt hoặc món chấm rau luộc, gợi ý thêm vài món tương tự", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Có nguyên liệu sườn non và dứa trong tủ, đề xuất giúp mình mấy món mặn đưa cơm", "intent": "goi_y_mon", "group": "04_mon_an_mien_tay"}
+{"text": "Món nào ít dầu mỡ thanh đạm cho người mới ốm dậy dễ ăn vậy bạn?", "intent": "goi_y_mon", "group": "07_mon_an_dinh_duong"}
+{"text": "Cho mình xin công thức nấu canh chua cá hú bông điên điển chuẩn miền Tây", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Hướng dẫn đầy đủ nguyên liệu và các bước làm vịt nấu chao béo ngậy nha", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Bếp chỉ giúp mình cách nấu hủ tiếu Mỹ Tho nước dùng ngọt thanh tại nhà", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Mình muốn xem công thức chi tiết món cá rô kho tộ với tiêu xanh thơm nức", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Làm gỏi ngó sen tôm thịt giòn ngon cho ngày tiệc theo công thức nào vậy?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Chỉ mình cách làm bánh tằm bì nước cốt dừa chuẩn vị quê hương miền Tây", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cho xin công thức món thịt ba rọi kho mắm ruốc sả ớt ăn cùng rau sống", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cách nấu chè bắp nước cốt dừa dẻo thơm gồm những nguyên liệu và bước nào?", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Hướng dẫn làm cá tai tượng chiên xù cuốn bánh tráng chấm mắm nêm đi bạn", "intent": "cong_thuc", "group": "03_huong_dan_nau_mon_mien_tay"}
+{"text": "Cá trê làm sạch nhớt bằng nước sôi hay muối chanh để không tanh khi kho gừng?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Sơ chế tôm sú rút chỉ đen trên lưng và ướp với gia vị gì trước khi rim?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Chân giò heo mua về thui rơm hay trụng nước sôi gừng để khử mùi hôi?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Rửa bao tử heo với giấm, chanh hay phèn chua sao cho trắng giòn hết mùi?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Bông súng và rau đắng sơ chế lặt tước thế nào để ăn lẩu mắm không bị dai?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Trước khi nướng thì ướp sườn cốt lết với mật ong và hành tỏi ra sao cho mềm?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Khử mùi tanh của cá kèo sống bằng tro hay giấm muối trước lúc bỏ vào nồi kho?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Sơ chế hoa chuối bào ngâm nước chanh muối như thế nào để không bị thâm đen?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Thịt ba chỉ trước khi kho tàu cần chần sơ nước sôi và ướp gia vị bao lâu?", "intent": "so_che", "group": "02_huong_dan_nau_an"}
+{"text": "Khi kho cá bông lau nên lật cá lúc nào và chỉnh lửa sao cho thịt cá săn không vỡ?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Nấu nước lèo hủ tiếu cần vớt bọt và giữ lửa liu riu thế nào để nước dùng trong?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Khi xào thịt bò với hành tây nên để lửa to đảo nhanh trong bao lâu để khỏi dai?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Chiên cá diêu hồng bước làm nóng chảo dầu thế nào để da cá giòn không dính chảo?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Cho nước cốt dừa vào nồi cà ri gà ở bước nào để nước sốt sánh béo không bị tách dầu?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Kho vịt nấu chao cần nấu lửa nhỏ bao lâu và nêm lại ở giai đoạn nào cho vừa?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Bước phi thơm tỏi ớt và trút nước mắm vào món cánh gà chiên thực hiện ra sao?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Tráng bánh xèo trên chảo nóng đổ bột từ ngoài vào hay từ giữa ra để viền mỏng giòn?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Khi nấu cháo cá lóc cần cho gừng và hành ngò vào lúc nào để giữ trọn mùi thơm?", "intent": "che_bien", "group": "02_huong_dan_nau_an"}
+{"text": "Nhà không có mắm cá linh thì nấu lẩu mắm dùng mắm cá sặc hoặc mắm thái thay được không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Thiếu rau om nấu canh chua có thể thay bằng ngò rí hoặc hành lá được không bạn?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có đường thốt nốt khi thắng nước màu kho cá, đổi sang đường trắng hoặc đường cát vàng sao cho ổn?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Hết rượu trắng để khử tanh cá gừng rồi, thay bằng giấm ăn hoặc chanh tươi được không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không ăn được thịt ba chỉ nhiều mỡ, thay bằng thịt nạc dăm khi kho trứng ổn không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Nhà hết chanh tươi pha nước mắm chua ngọt thì dùng quất hay giấm gạo thay thế?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Thiếu sả cây tươi khi kho thịt mắm ruốc dùng sả băm khô đóng hũ thay được không?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Không có bột gạo giòn đổ bánh xèo thì pha bột mì với bột bắp thay thế tỉ lệ sao?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Ai không dùng bột ngọt khi nêm canh thì thay bằng gia vị tự nhiên nào cho ngọt thanh?", "intent": "thay_the", "group": "06_thay_the_nguyen_lieu"}
+{"text": "Nồi cá kho tộ ăn không hết nên cất hộp thủy tinh trong ngăn mát bảo quản được mấy ngày?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Tôm tươi bóc vỏ xong cấp đông bảo quản bao lâu mà thịt tôm vẫn giữ độ ngọt chắc?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Thịt kho tàu nấu xong bảo quản tủ lạnh rồi hâm lại mỗi bữa ăn mấy ngày cho an toàn?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Mực tươi mua về chưa nấu ngay thì cất ngăn đá hay ướp đá lạnh bảo quản qua ngày?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Dưa cải chua làm tại nhà sau khi chua vừa đủ nên bảo quản tủ lạnh thế nào khỏi bị khú?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Chả lụa miền Tây gói lá chuối bảo quản ngăn mát được bao nhiêu ngày sau khi mở?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Nước dùng hủ tiếu hầm sẵn để nguội trữ đông trong hộp chia phần giữ được mấy tuần?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Bánh ít trần hoặc bánh lá mơ để nhiệt độ phòng được mấy tiếng trước khi phải bỏ tủ lạnh?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Cách bảo quản hành phi và tóp mỡ giòn rụm trong hũ kín để cả tháng không bị ỉu?", "intent": "bao_quan", "group": "09_bao_quan_an_toan_thuc_pham"}
+{"text": "Một tô bún nước lèo Sóc Trăng đầy đủ thịt cá tôm chứa khoảng bao nhiêu calo và đạm?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Khẩu phần 2 người ăn lẩu cá linh bông điên điển ước tính năng lượng và chất xơ ra sao?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Mình muốn giảm natri và chất béo bão hòa, so sánh giá trị dinh dưỡng cá hấp và cá chiên giúp nhé", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Một cái bánh xèo miền Tây chiên giòn với nhân tôm thịt chứa tầm bao nhiêu kcal?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Bữa ăn gồm thịt kho tiêu, canh bầu và cơm trắng có cân đối đạm, tinh bột và chất xơ không?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Trứng vịt và thịt ba rọi cung cấp bao nhiêu gam protein và chất béo trên mỗi khẩu phần?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Ăn vịt nấu chao chấm bánh mì có lượng calo và chất béo cao hơn bún cá không?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Cần chế độ ăn giàu đạm ít đường để tập thể thao, món miền Tây nào đáp ứng tốt nhất?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Nước dừa tươi trong món kho làm tăng thêm bao nhiêu kcal và đường tự nhiên?", "intent": "dinh_duong", "group": "08_dinh_duong"}
+{"text": "Trưa nay chỉ rảnh đúng 15 phút, bày mình nấu món gì siêu nhanh mà ăn cơm vẫn ngon?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Món canh rau nào nấu cực nhanh dưới 10 phút khi vừa tan làm về muộn?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Sáng vội lắm chỉ kịp chiên hoặc áp chảo dưới 10 phút, gợi ý món nhanh gọn đi", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Có sẵn đậu hũ và hành lá, làm món gì lẹ trong 15 phút để ăn tối ngay?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Chỉ mình vài món thịt heo băm chế biến nhanh gọn dưới 20 phút không cần ướp lâu", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Món cá nào hấp hoặc kho nhanh gọn mất chưa tới 20 phút cho bữa cơm gấp?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Cơm chiên trứng nhanh nhất làm sao chỉ mất 10 phút là dọn lên ăn được?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Cuối giờ bận không kịp nấu cầu kỳ, món gì dễ làm tốc độ trong vòng 15 phút?", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Gợi ý thực đơn bữa tối nấu nhanh 2 món gọn lẹ trong 20 phút cho hai người", "intent": "nau_nhanh", "group": "02_huong_dan_nau_an"}
+{"text": "Rau đắng đất khác gì với rau đắng biển khi nấu cháo cá lóc miền Tây?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Tại sao đường phèn lại giúp nước dùng hủ tiếu và món chè có vị ngọt thanh hơn đường cát?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Bông so đũa là loại rau nào và vì sao người miền Tây hay bỏ vào canh chua?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Khác biệt giữa nước cốt dừa nhất và nước dão dừa khi nấu món kho hoặc chè là gì?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Vì sao người miền Tây hay nêm thêm một xíu đường vào hầu hết các món kho mặn?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Ngải bún là củ gì và có vai trò thế nào trong hương vị đặc trưng của bún nước lèo?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Chao môn khác với chao trắng bình thường ở điểm nào khi dùng ướp vịt nấu chao?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Mắm ruốc Huế khác gì mắm ruốc miền Tây về độ mặn, mùi thơm và cách xào sả?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}
+{"text": "Tóp mỡ thắng từ mỡ gáy khác gì mỡ sa về độ giòn và độ béo ngậy khi làm kho quẹt?", "intent": "thong_tin", "group": "05_giai_thich_nguyen_lieu"}

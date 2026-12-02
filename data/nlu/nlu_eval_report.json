@@ -1,0 +1,206 @@
+{
+  "metrics": {
+    "n_splits": 5,
+    "so_mau_tu_nhien": 180,
+    "so_mau_huan_luyen_tong": 887,
+    "so_intent": 9,
+    "cv_accuracy": 0.9,
+    "cv_macro_f1": 0.901,
+    "thoi_gian_train_giay": 2.183,
+    "per_intent_f1": {
+      "bao_quan": 0.95,
+      "che_bien": 0.8095,
+      "cong_thuc": 0.95,
+      "dinh_duong": 0.9189,
+      "goi_y_mon": 0.8837,
+      "nau_nhanh": 0.9744,
+      "so_che": 0.7805,
+      "thay_the": 1.0,
+      "thong_tin": 0.8421
+    }
+  },
+  "sample_analysis": [
+    {
+      "cau_goc": "Xin chào, hôm nay trời mưa lạnh quá gợi ý giúp mình một số món thịt kho cho ấm bụng nha!",
+      "chao_hoi": "Xin chào",
+      "boi_canh": [
+        "troi_mua_lanh"
+      ],
+      "cau_hoi_chinh": "hôm nay trời mưa lạnh quá gợi ý giúp mình một số món thịt kho cho ấm bụng",
+      "ve_cau": [
+        "hôm nay trời mưa lạnh quá gợi ý giúp mình một số món thịt kho cho ấm bụng nha"
+      ],
+      "ve_phu": [],
+      "du_doan_intent": {
+        "intent": "goi_y_mon",
+        "diem": 0.7053,
+        "top": [
+          [
+            "goi_y_mon",
+            0.7053
+          ],
+          [
+            "cong_thuc",
+            0.0892
+          ],
+          [
+            "bao_quan",
+            0.0409
+          ]
+        ]
+      }
+    },
+    {
+      "cau_goc": "Bữa nay nhà còn thịt ba chỉ với trứng, mần món gì bắt cơm rồi chỉ cách nấu giúp mình với.",
+      "chao_hoi": "",
+      "boi_canh": [
+        "dua_com"
+      ],
+      "cau_hoi_chinh": "Bữa nay nhà còn thịt ba chỉ với trứng, mần món gì bắt cơm rồi chỉ cách nấu",
+      "ve_cau": [
+        "Bữa nay nhà còn thịt ba chỉ với trứng, mần món gì bắt cơm",
+        "chỉ cách nấu giúp mình với"
+      ],
+      "ve_phu": [
+        "chỉ cách nấu giúp mình với"
+      ],
+      "du_doan_intent": {
+        "intent": "goi_y_mon",
+        "diem": 0.5662,
+        "top": [
+          [
+            "goi_y_mon",
+            0.5662
+          ],
+          [
+            "bao_quan",
+            0.0872
+          ],
+          [
+            "nau_nhanh",
+            0.0809
+          ]
+        ]
+      }
+    },
+    {
+      "cau_goc": "Trời oi bức quá muốn đổi món thanh mát, nhưng mình không ăn được tôm cua nhé.",
+      "chao_hoi": "",
+      "boi_canh": [
+        "troi_nong_giai_nhiet"
+      ],
+      "cau_hoi_chinh": "muốn đổi món thanh mát, nhưng mình không ăn được tôm cua",
+      "ve_cau": [
+        "Trời oi bức quá muốn đổi món thanh mát",
+        "nhưng mình không ăn được tôm cua nhé"
+      ],
+      "ve_phu": [
+        "Trời oi bức quá muốn đổi món thanh mát",
+        "nhưng mình không ăn được tôm cua nhé"
+      ],
+      "du_doan_intent": {
+        "intent": "goi_y_mon",
+        "diem": 0.3378,
+        "top": [
+          [
+            "goi_y_mon",
+            0.3378
+          ],
+          [
+            "thong_tin",
+            0.133
+          ],
+          [
+            "bao_quan",
+            0.1134
+          ]
+        ]
+      }
+    },
+    {
+      "cau_goc": "Nhà hết me vắt rồi, nấu canh chua cá lóc thay bằng gì được vậy bếp ơi?",
+      "chao_hoi": "",
+      "boi_canh": [],
+      "cau_hoi_chinh": "Nhà hết me vắt rồi, nấu canh chua cá lóc thay bằng gì được vậy bếp ơi?",
+      "ve_cau": [
+        "Nhà hết me vắt rồi, nấu canh chua cá lóc thay bằng gì được vậy bếp ơi"
+      ],
+      "ve_phu": [],
+      "du_doan_intent": {
+        "intent": "thay_the",
+        "diem": 0.6995,
+        "top": [
+          [
+            "thay_the",
+            0.6995
+          ],
+          [
+            "cong_thuc",
+            0.072
+          ],
+          [
+            "goi_y_mon",
+            0.0566
+          ]
+        ]
+      }
+    },
+    {
+      "cau_goc": "Món thịt kho hột vịt nấu xong cất tủ lạnh được mấy ngày, với lại khoảng bao nhiêu calo một phần?",
+      "chao_hoi": "",
+      "boi_canh": [],
+      "cau_hoi_chinh": "Món thịt kho trứng vịt nấu xong cất tủ lạnh được mấy ngày, với lại khoảng bao nhiêu calo một phần?",
+      "ve_cau": [
+        "Món thịt kho trứng vịt nấu xong cất tủ lạnh được mấy ngày",
+        "với lại khoảng bao nhiêu calo một phần"
+      ],
+      "ve_phu": [],
+      "du_doan_intent": {
+        "intent": "dinh_duong",
+        "diem": 0.3652,
+        "top": [
+          [
+            "dinh_duong",
+            0.3652
+          ],
+          [
+            "bao_quan",
+            0.3023
+          ],
+          [
+            "thong_tin",
+            0.0759
+          ]
+        ]
+      }
+    },
+    {
+      "cau_goc": "Cá lóc mua về nhiều nhớt quá, sơ chế khử tanh thế nào trước khi kho?",
+      "chao_hoi": "",
+      "boi_canh": [],
+      "cau_hoi_chinh": "Cá lóc mua về nhiều nhớt quá, sơ chế khử tanh thế nào trước khi kho?",
+      "ve_cau": [
+        "Cá lóc mua về nhiều nhớt quá, sơ chế khử tanh thế nào trước khi kho"
+      ],
+      "ve_phu": [],
+      "du_doan_intent": {
+        "intent": "so_che",
+        "diem": 0.9415,
+        "top": [
+          [
+            "so_che",
+            0.9415
+          ],
+          [
+            "dinh_duong",
+            0.0142
+          ],
+          [
+            "goi_y_mon",
+            0.01
+          ]
+        ]
+      }
+    }
+  ]
+}

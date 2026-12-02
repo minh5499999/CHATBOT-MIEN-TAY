@@ -1,0 +1,66 @@
+# Môi trường ảo
+.venv/
+.venv_uv_cu/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+
+# Editor / hệ điều hành
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# Khóa bí mật & Cấu hình nhạy cảm
+.env*
+*.env
+!.env.example
+.streamlit/secrets.toml
+!.streamlit/secrets.toml.example
+
+# Bản sao lưu & Thử nghiệm tạm thời
+*.bak*
+backups/
+scratch/
+
+# Bộ đệm vector (sinh lại được) và nhật ký hội thoại
+kho_vector/_bo_dem/
+logs/
+
+# Tài khoản và lịch sử trò chuyện của người dùng (chỉ lưu trên máy)
+du_lieu_nguoi_dung/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+staging/*/runtime/
+
+# Báo cáo, kiểm toán, file Excel nháp & dữ liệu thí nghiệm không cần để chạy app
+reports/
+audit/
+câu hoi.xlsx
+
+# Các kho vector thí nghiệm / đánh giá (giữ lại kho chính cau_truc_tat_ca)
+kho_vector/co_dinh_*/
+kho_vector/de_quy_*/
+kho_vector/cau_truc_Train/
+data/doan/doan_co_dinh.jsonl
+data/doan/doan_de_quy.jsonl
+data/doan/_toan_bo.json
+
+# Dữ liệu xây dựng thô & bản staging cũ (giữ lại staging/release_candidate_20261123_excel_calo runtime)
+staging/release_candidate_20261116_v5/
+staging/release_candidate_20261123_excel_calo/pipeline/usda_raw/
+staging/release_candidate_20261123_excel_calo/pipeline/usda_sr_2018-04_review.json
+staging/release_candidate_20261123_excel_calo/kho_vector/answer_Train/
+staging/release_candidate_20261123_excel_calo/archive/
+staging/release_candidate_20261123_excel_calo/doan/
+staging/release_candidate_20261123_excel_calo/master/
+staging/release_candidate_20261123_excel_calo/merged/

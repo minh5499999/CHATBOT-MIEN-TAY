@@ -1,0 +1,28 @@
+# Tách từ, tách đoạn (Bài 3, Bài 4 – Phần I)
+underthesea==9.5.0
+transformers==5.19.0
+
+# Sinh vector và kho vector (Bài 4 – Phần II)
+# torch bản CPU: pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1
+sentence-transformers==6.1.0
+faiss-cpu==1.15.1
+numpy==2.5.4
+
+# Kho tri thức đồ thị Neo4j (tìm bằng chỉ mục vector của Neo4j, tắt thì tự dùng FAISS)
+neo4j==6.4.1
+
+# Cấu hình và khóa bí mật
+python-dotenv==1.2.4
+
+# Giao diện web (Giai đoạn 4)
+streamlit==1.66.0
+
+# Đăng nhập bằng Gmail (st.login)
+Authlib==1.9.1
+
+# LCEL, Documents, prompts: local orchestration, no cloud model API
+langchain-core==1.7.1
+
+# Database tai khoan va phan quyen MySQL; RSA cho caching_sha2_password
+PyMySQL[rsa]==1.1.2
